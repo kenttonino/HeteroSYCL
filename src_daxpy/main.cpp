@@ -11,6 +11,7 @@
 #include "./daxpy/daxpy.hpp"
 #include "../utils/utils.hpp"
 #include "./display/display.hpp"
+#include "sycl/device_selector.hpp"
 
 int main() {
   // Show program description.
