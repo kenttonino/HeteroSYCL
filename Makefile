@@ -44,7 +44,7 @@ build-daxpy:
 	${CXX} ${WARNINGS} ${HEADERS_GLOBAL} ${HEADERS_DAXPY} ./src_daxpy/main.cpp ${SOURCE_FILES_GLOBAL} ${SOURCE_FILES_DAXYPY} -o ./build/src_daxpy
 run-daxpy: build-daxpy
 	clear
-	ONEAPI_DEVICE_SELECTOR=level_zero:gpu ./build/src_daxpy
+	ONEAPI_DEVICE_SELECTOR="*:gpu" ./build/src_daxpy
 
 # ------------------------------ #
 # 															 #
@@ -58,4 +58,4 @@ build-hello:
 	${CXX} ${WARNINGS} ${HEADERS_GLOBAL} ${HEADERS_HELLO} ./src_hello/main.cpp ${SOURCE_FILES_GLOBAL} ${SOURCE_FILES_HELLO} -o ./build/src_hello
 run-hello: build-hello
 	clear
-	ONEAPI_DEVICE_SELECTOR=level_zero:gpu ./build/src_hello
+	ONEAPI_DEVICE_SELECTOR="*:gpu" ./build/src_hello
