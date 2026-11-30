@@ -69,6 +69,17 @@ make run-daxpy
 make run-hello
 ```
 
+> - You can modify the executable script in Makefile and prefix the type of devices you want to run.
+> - Note this might need you modify the selected queue device.
+
+```sh
+# All GPU devices on the level_zero platform.
+ONEAPI_DEVICE_SELECTOR=level_zero:gpu ./build/*
+
+# Use CPU devices.
+ONEAPI_DEVICE_SELECTOR="*:cpu"
+```
+
 <br />
 <br />
 <br />
@@ -79,3 +90,4 @@ make run-hello
 
 > - https://link.springer.com/book/10.1007/978-1-4842-5574-2
 > - https://www.intel.com/content/www/us/en/docs/dpcpp-cpp-compiler/developer-guide-reference/2026-2/overview.html
+> - [DPC++ Compiler Environment Variable](https://intel.github.io/llvm/EnvironmentVariables.html#oneapi-device-selector:~:text=The%20following%20examples%20further%20illustrate%20the%20usage%20of%20this%20environment%20variable%3A)
